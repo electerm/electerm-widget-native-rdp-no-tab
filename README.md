@@ -1,6 +1,6 @@
 # Native RDP without a tab
 
-[简体中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+[简体中文](README_CN.md)
 
 When an RDP bookmark launches Windows Remote Desktop (`mstsc.exe`), this widget closes the corresponding Electerm tab. You can then sign in and work in the Remote Desktop window. If the client fails to launch, the tab stays open so you can retry.
 
