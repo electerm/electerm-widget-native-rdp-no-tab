@@ -1,6 +1,6 @@
 # 自动关闭外部 RDP 标签页
 
-[English](README.md)
+[English](README.md) · [Electerm 文档](https://docs.electerm.org)
 
 通过 Electerm 的 RDP 书签启动 Windows 远程桌面客户端（`mstsc.exe`）后，插件会自动关闭对应的 Electerm 标签页。你可以在远程桌面窗口中登录并继续工作。如果客户端启动失败，标签页会保留，方便重试。
 
